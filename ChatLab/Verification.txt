@@ -1,0 +1,15 @@
+ChatLab / isolated simulator run
+Command: ./verify.sh
+iPhone 17, iOS 27.2 Simulator (24B8117)
+Selected lines from the test log, excluding machine paths and identifiers.
+
+Xcode 27.2
+Build version 27B52
+Test Case '-[ChatLayoutTests.ChatLayoutTests testDockedOverlapExcludesBottomSafeArea]' passed (0.000 seconds).
+Test Case '-[ChatLayoutTests.ChatLayoutTests testHiddenAndFloatingFramesReserveNothing]' passed (0.000 seconds).
+Test Case '-[ChatLayoutTests.ChatLayoutTests testSendingDropsWhitespaceAndAssignsStableIdentityToRepeatedText]' passed (0.000 seconds).
+Test Case '-[ChatLayoutTests.ChatLayoutTests testShowResizeHideUsesCurrentOverlapWithoutAccumulation]' passed (0.000 seconds).
+Test Case '-[ChatLayoutTests.ChatLayoutTests testSpacerBounds]' passed (0.000 seconds).
+Test Case '-[ChatLabUITests.ChatLabUITests testPreviewCoversFixedInputThenSpacerRestoresIt]' passed (14.264 seconds).
+Test Case '-[ChatLabUITests.ChatLabUITests testSoftwareKeyboardAndLocalMessage]' passed (14.542 seconds).
+** TEST SUCCEEDED **

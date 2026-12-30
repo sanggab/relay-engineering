@@ -1,0 +1,180 @@
+.bench {
+  display: grid;
+  grid-template-columns: 204px minmax(0, 1fr);
+  gap: 26px;
+  align-items: start;
+}
+.bench ol {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 5px;
+}
+.bench li {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  font-size: 15px;
+  padding: 13px;
+  color: #606877;
+  font-weight: 550;
+  border-radius: 10px;
+}
+.bench li span {
+  width: 25px;
+  height: 25px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 1px solid #d6dae2;
+  font-size: 12px;
+}
+.bench li[aria-current] {
+  color: #ad3601;
+  background: #fff1e8;
+  font-weight: 700;
+}
+.bench li[aria-current] span {
+  background: #c8420b;
+  border-color: #c8420b;
+  color: white;
+}
+.bench li.done span {
+  background: #ddf6eb;
+  border-color: #ddf6eb;
+  color: #007454;
+}
+.lab-heading {
+  margin-bottom: 24px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid var(--line);
+}
+.lab-heading small {
+  color: var(--burnt);
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+.lab-heading h2 {
+  margin-top: 6px;
+  font-size: 25px;
+  scroll-margin-top: 20px;
+}
+.lab-heading h2:focus {
+  outline: none;
+}
+.brief,
+.repair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin: 20px 0 28px;
+}
+.brief > div {
+  padding: 24px;
+  background: var(--wash);
+  border-radius: 12px;
+}
+.brief svg {
+  color: var(--burnt);
+  margin-bottom: 30px;
+}
+.brief h3 {
+  margin-top: 8px;
+}
+.guided .intro {
+  margin-top: 24px;
+}
+.guided .intro h1 {
+  font-size: clamp(30px, 3vw, 41px);
+}
+.guided .handoff {
+  max-height: 440px;
+  overflow: auto;
+}
+.repair {
+  grid-template-columns: 1.25fr 1fr;
+  gap: 26px;
+  align-items: center;
+}
+.repair .between,
+.guided .between {
+  flex-wrap: wrap;
+}
+.run-pick {
+  padding-top: 28px;
+  margin-top: 28px;
+  border-top: 1px solid var(--line);
+}
+.guided .result-layout {
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+.guided .case-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.guided .evidence {
+  grid-template-columns: 1fr 1fr;
+}
+.guided .actions {
+  margin-top: 20px;
+}
+@media (max-width: 960px) {
+  .bench {
+    grid-template-columns: 100%;
+    gap: 16px;
+  }
+  .bench ol {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .bench li {
+    padding: 7px 4px;
+    gap: 6px;
+    font-size: 13px;
+  }
+}
+@media (max-width: 760px) {
+  .brief,
+  .repair,
+  .guided .evidence,
+  .guided .case-buttons {
+    grid-template-columns: 1fr;
+  }
+  .bench li {
+    flex-direction: column;
+    gap: 5px;
+    font-size: clamp(10px, 3vw, 13px);
+    padding: 6px 0;
+  }
+  .brief > div {
+    padding: 16px;
+  }
+  .brief svg {
+    margin-bottom: 16px;
+  }
+  .guided .segment button {
+    padding: 8px;
+    font-size: 12px;
+  }
+  .guided .intro {
+    margin: 12px 0 18px;
+  }
+  .guided .intro p {
+    font-size: 14px;
+  }
+}
+.latest-recap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px 18px;
+  align-items: center;
+  justify-content: space-between;
+  background: #f3f4f6;
+  border-radius: 10px;
+  padding: 15px 18px;
+  font-size: 14px;
+}
+.latest-recap span {
+  font-variant-numeric: tabular-nums;
+  color: #444d59;
+}

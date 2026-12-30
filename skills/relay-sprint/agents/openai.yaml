@@ -1,0 +1,3 @@
+interface:
+  display_name: "Relay Sprint"
+  short_description: "가상 티켓으로 정책·디자인·QA 검토 자료를 생성하는 로컬 예시"

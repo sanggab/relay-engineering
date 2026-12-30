@@ -1,0 +1,146 @@
+.sp-frame {
+  container-type: inline-size;
+  width: 100%;
+  max-width: 340px;
+  margin-inline: auto;
+  overflow: hidden;
+  color: #17181b;
+  background: #fff;
+  border: 1px solid #dedfe2;
+  border-radius: 14px;
+  font-size: 13px;
+  letter-spacing: -0.02em;
+  line-height: 1.4;
+  text-align: left;
+  font-variant-numeric: tabular-nums;
+}
+
+.sp-status,
+.sp-title,
+.sp-item,
+.sp-pair {
+  display: flex;
+  align-items: center;
+}
+
+.sp-status {
+  height: 28px;
+  padding: 4px 20px 0;
+  gap: 4px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.sp-status svg:first-child {
+  margin-left: auto;
+}
+
+.sp-battery {
+  position: relative;
+  width: 19px;
+  height: 9px;
+  background: currentColor;
+  border: 1px solid #898b91;
+  border-radius: 2px;
+  box-shadow: inset 0 0 0 1px white;
+}
+
+.sp-battery::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 100%;
+  margin-left: 2px;
+  width: 1.5px;
+  height: 3px;
+  border-radius: 1px;
+  background: #898b91;
+}
+
+.sp-title {
+  position: relative;
+  height: 43px;
+  justify-content: center;
+  border-bottom: 1px solid #edeef1;
+  font-size: 16px;
+  font-weight: 750;
+}
+
+.sp-title svg {
+  position: absolute;
+  left: 12px;
+}
+
+.sp-item {
+  gap: 14px;
+  padding: 18px 6%;
+  border-bottom: 6px solid #f5f6f8;
+}
+
+.sp-jacket {
+  width: 31%;
+  max-width: 86px;
+  min-width: 65px;
+  padding: 3px;
+  background: linear-gradient(130deg, #f6f4ef, #ebe8e2);
+  border-radius: 6px;
+}
+
+.sp-category {
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 0.04em;
+}
+.sp-name {
+  margin: 3px 0 6px;
+  font-size: 14px;
+  font-weight: 650;
+}
+.sp-option {
+  font-size: 12px;
+  color: #70737b;
+}
+.sp-summary {
+  padding: 21px 6% 22px;
+}
+.sp-pair {
+  justify-content: space-between;
+  gap: 6px;
+  color: #50545d;
+}
+.sp-pair + .sp-pair {
+  margin-top: 12px;
+}
+.sp-pair span {
+  color: #17181b;
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.sp-pair .sp-accent {
+  color: #c84309;
+}
+.sp-pair .sp-muted {
+  color: #686e79;
+}
+
+.sp-home {
+  width: 32%;
+  height: 4px;
+  margin: 16px auto 7px;
+  border-radius: 4px;
+  background: #16171a;
+}
+
+@container (max-width: 260px) {
+  .sp-item {
+    padding-block: 22px;
+    gap: 10px;
+  }
+  .sp-pair {
+    font-size: 12px;
+  }
+  .sp-pair span {
+    font-size: 13px;
+  }
+}

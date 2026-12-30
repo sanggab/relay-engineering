@@ -1,0 +1,13 @@
+node_modules/
+/dist/*
+!/dist/index.html
+test-results/
+playwright-report/
+.DS_Store
+.env*
+*.log
+.build/
+.swiftpm/
+xcuserdata/
+DerivedData/
+*.xcresult/

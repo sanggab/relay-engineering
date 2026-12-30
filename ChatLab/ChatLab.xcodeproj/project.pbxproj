@@ -1,0 +1,492 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		122435453DFD12FAC10EB4AB /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A9AB3592414131C3B715520C /* Foundation.framework */; };
+		2D3A567CA093D07072EEE090 /* ChatLabApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 276272539296034DEEE539ED /* ChatLabApp.swift */; };
+		80AD6518A90FF04AEF85337D /* ChatLabUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58CBC4917F5D516F9B22180F /* ChatLabUITests.swift */; };
+		8BAEDE07002777D3888CE400 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A9AB3592414131C3B715520C /* Foundation.framework */; };
+		E4C94BD1DFD3BB011F6F2959 /* ChatUI in Frameworks */ = {isa = PBXBuildFile; productRef = 70033216F8913FB98ADF586D /* ChatUI */; };
+		F93AE7DE80DEE63467F3765D /* ChatLayout in Frameworks */ = {isa = PBXBuildFile; productRef = 010336E5CC7FE6B0D219D45D /* ChatLayout */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		CAEAD6ED107DC5B9875D84FA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 65DA12B704EA6396C746E970 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E77358FB1383EBDA7382B0A3;
+			remoteInfo = ChatLab;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		276272539296034DEEE539ED /* ChatLabApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ChatLabApp.swift; sourceTree = "<group>"; };
+		58CBC4917F5D516F9B22180F /* ChatLabUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ChatLabUITests.swift; sourceTree = "<group>"; };
+		A9AB3592414131C3B715520C /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		CFB2398C68067CCA2C720C20 /* ChatLab.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ChatLab.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EA375F84D0B005BCDF344484 /* ChatLabUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ChatLabUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C34845EEB17AA044D68651A3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				122435453DFD12FAC10EB4AB /* Foundation.framework in Frameworks */,
+				F93AE7DE80DEE63467F3765D /* ChatLayout in Frameworks */,
+				E4C94BD1DFD3BB011F6F2959 /* ChatUI in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F458F813069954EDCFC94512 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8BAEDE07002777D3888CE400 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		07D23AC22121CBD5140813DC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CFB2398C68067CCA2C720C20 /* ChatLab.app */,
+				EA375F84D0B005BCDF344484 /* ChatLabUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		11E47BA4238EF5239F07C937 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				58CBC4917F5D516F9B22180F /* ChatLabUITests.swift */,
+			);
+			name = UITests;
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		363B5EE87679510F114F97EA = {
+			isa = PBXGroup;
+			children = (
+				07D23AC22121CBD5140813DC /* Products */,
+				A6EDA1809FA2118101ED6615 /* Frameworks */,
+				9F9FBC453082D386831FBD43 /* App */,
+				11E47BA4238EF5239F07C937 /* UITests */,
+			);
+			sourceTree = "<group>";
+		};
+		63901371DE73F4C248A4B838 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				A9AB3592414131C3B715520C /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		9F9FBC453082D386831FBD43 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				276272539296034DEEE539ED /* ChatLabApp.swift */,
+			);
+			name = App;
+			path = App;
+			sourceTree = "<group>";
+		};
+		A6EDA1809FA2118101ED6615 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				63901371DE73F4C248A4B838 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		960445490D2160355DCAFA1E /* ChatLabUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C811FA32CFD90CF009A25B41 /* Build configuration list for PBXNativeTarget "ChatLabUITests" */;
+			buildPhases = (
+				C56DF49420DD83152170F490 /* Sources */,
+				F458F813069954EDCFC94512 /* Frameworks */,
+				415DDBA395AD5EE39791CF26 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F37138B2656BA8BAD9E9C14C /* PBXTargetDependency */,
+			);
+			name = ChatLabUITests;
+			productName = ChatLabUITests;
+			productReference = EA375F84D0B005BCDF344484 /* ChatLabUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		E77358FB1383EBDA7382B0A3 /* ChatLab */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 034A2A0167C81C492A8D72A0 /* Build configuration list for PBXNativeTarget "ChatLab" */;
+			buildPhases = (
+				C40CE8EA01952C704FCCD52C /* Sources */,
+				C34845EEB17AA044D68651A3 /* Frameworks */,
+				4002079800FDD0D5E299E495 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ChatLab;
+			packageProductDependencies = (
+				010336E5CC7FE6B0D219D45D /* ChatLayout */,
+				70033216F8913FB98ADF586D /* ChatUI */,
+			);
+			productName = ChatLab;
+			productReference = CFB2398C68067CCA2C720C20 /* ChatLab.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		65DA12B704EA6396C746E970 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = E7213CF9BF1FFD6CA42AF099 /* Build configuration list for PBXProject "ChatLab" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 363B5EE87679510F114F97EA;
+			minimizedProjectReferenceProxies = 0;
+			packageReferences = (
+				248FB251530CBF24B0705A83 /* XCLocalSwiftPackageReference "ChatKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 07D23AC22121CBD5140813DC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E77358FB1383EBDA7382B0A3 /* ChatLab */,
+				960445490D2160355DCAFA1E /* ChatLabUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4002079800FDD0D5E299E495 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		415DDBA395AD5EE39791CF26 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C40CE8EA01952C704FCCD52C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2D3A567CA093D07072EEE090 /* ChatLabApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C56DF49420DD83152170F490 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				80AD6518A90FF04AEF85337D /* ChatLabUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F37138B2656BA8BAD9E9C14C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = ChatLab;
+			target = E77358FB1383EBDA7382B0A3 /* ChatLab */;
+			targetProxy = CAEAD6ED107DC5B9875D84FA /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0522B6F0D1769279F3B204F1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.example.ChatLabUITests;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = ChatLab;
+			};
+			name = Debug;
+		};
+		1424EAA2A0A6C9317532CC0B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		4757F22F2F66E10368B8A8AA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.example.ChatLab;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A8496D23C1B81BEAE6018725 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		FB4D24F7059DB525F6467B92 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.example.ChatLab;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		FF268FF7E05E5CE72E6F9F4A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.example.ChatLabUITests;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = ChatLab;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		034A2A0167C81C492A8D72A0 /* Build configuration list for PBXNativeTarget "ChatLab" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4757F22F2F66E10368B8A8AA /* Release */,
+				FB4D24F7059DB525F6467B92 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C811FA32CFD90CF009A25B41 /* Build configuration list for PBXNativeTarget "ChatLabUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FF268FF7E05E5CE72E6F9F4A /* Release */,
+				0522B6F0D1769279F3B204F1 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E7213CF9BF1FFD6CA42AF099 /* Build configuration list for PBXProject "ChatLab" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1424EAA2A0A6C9317532CC0B /* Debug */,
+				A8496D23C1B81BEAE6018725 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		248FB251530CBF24B0705A83 /* XCLocalSwiftPackageReference "ChatKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ChatKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		010336E5CC7FE6B0D219D45D /* ChatLayout */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 248FB251530CBF24B0705A83 /* XCLocalSwiftPackageReference "ChatKit" */;
+			productName = ChatLayout;
+		};
+		70033216F8913FB98ADF586D /* ChatUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 248FB251530CBF24B0705A83 /* XCLocalSwiftPackageReference "ChatKit" */;
+			productName = ChatUI;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 65DA12B704EA6396C746E970 /* Project object */;
+}
